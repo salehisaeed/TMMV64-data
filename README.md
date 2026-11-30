@@ -125,17 +125,18 @@ matrix of a laminate with its inverse. Code, not data: download it next to your 
 
 Source: Ehsan Ghane, written for this course (TMMV64, Linköping University).
 
-## lecture08: convolutional neural networks (the code behind the slides)
+## convolutional-networks: the code behind the slides on convolutional neural networks
 
 | File | Size |
 |:--|--:|
-| `lecture08/temperature_linkoping_2022-03.csv` | 9 kB |
-| `lecture08/concrete_cracks_64.npz` | 9 MB |
-| `lecture08/mnist.npz` | 11 MB |
-| `lecture08/liu_logo_38x22.png` | 1 kB |
-| `lecture08/concrete_wall.jpg` | 0.3 MB |
-| `lecture08/cylinder_wake_Re100_500_1000.npz` | 22 MB |
-| `lecture08/middelgrunden_480x300.png` | 53 kB |
+| `convolutional-networks/temperature_linkoping_2022-03.csv` | 9 kB |
+| `convolutional-networks/concrete_cracks_64.npz` | 9 MB |
+| `convolutional-networks/mnist.npz` | 11 MB |
+| `convolutional-networks/liu_logo_38x22.png` | 1 kB |
+| `convolutional-networks/concrete_wall.jpg` | 0.3 MB |
+| `convolutional-networks/cylinder_wake_Re100_500_1000.npz` | 22 MB |
+| `convolutional-networks/middelgrunden_480x300.png` | 53 kB |
+| `convolutional-networks/cylinder_wake_sensors.npz` | 28 MB |
 
 **`temperature_linkoping_2022-03.csv`**: the hourly air temperature at Linköping-Malmslätt (station 85240) for 400 hours
 from 1 March 2022, in °C; eight missing hours filled by linear interpolation.
@@ -146,6 +147,13 @@ Source: SMHI, open data. License: [CC BY 4.0](https://creativecommons.org/licens
 shrunk from 227 × 227 color.
 Source: Ç. F. Özgenel, Concrete Crack Images for Classification, Mendeley Data (2019),
 [doi:10.17632/5y9wdsg2zt.2](https://doi.org/10.17632/5y9wdsg2zt.2). License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+**`cylinder_wake_sensors.npz`**: the cylinder wake ready for learning the whole field from 12 × 6 sensors. For three
+sets of moments, the sensor readings `sensors_<set>` (moments × 2 × 6 × 12: u, v) and the whole fields `fields_<set>`
+(moments × 2 × 97 × 193, float16): `train`, Re = 100 and 1000, t = 300.2 to 314.9, with their mirror images
+(y → −y, v → −v); `check`, t = 315 to 317, likewise; `Re500`, Re = 500, t = 300.2 to 325, for testing. Also the grid `x`,
+`y`, the `cylinder` mask and the sensor positions `sensor_x`, `sensor_y`. Made from `cylinder_wake_Re100_500_1000.npz`.
+Source and license: as that file.
 
 **`middelgrunden_480x300.png`**: the Middelgrunden offshore wind farm near Copenhagen, a row of turbines and their
 reflections, in gray, cropped and shrunk to 480 × 300 pixels. Source: photo by Kim Hansen, postprocessing by Richard Bartz and Kim Hansen, Wikimedia Commons,
