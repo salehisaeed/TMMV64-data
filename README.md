@@ -135,6 +135,7 @@ Source: Ehsan Ghane, written for this course (TMMV64, Linköping University).
 | `lecture08/liu_logo_38x22.png` | 1 kB |
 | `lecture08/concrete_wall.jpg` | 0.3 MB |
 | `lecture08/cylinder_wake_Re100_500_1000.npz` | 22 MB |
+| `lecture08/middelgrunden_480x300.png` | 53 kB |
 
 **`temperature_linkoping_2022-03.csv`**: the hourly air temperature at Linköping-Malmslätt (station 85240) for 400 hours
 from 1 March 2022, in °C; eight missing hours filled by linear interpolation.
@@ -145,6 +146,11 @@ Source: SMHI, open data. License: [CC BY 4.0](https://creativecommons.org/licens
 shrunk from 227 × 227 color.
 Source: Ç. F. Özgenel, Concrete Crack Images for Classification, Mendeley Data (2019),
 [doi:10.17632/5y9wdsg2zt.2](https://doi.org/10.17632/5y9wdsg2zt.2). License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+**`middelgrunden_480x300.png`**: the Middelgrunden offshore wind farm near Copenhagen, a row of turbines and their
+reflections, in gray, cropped and shrunk to 480 × 300 pixels. Source: photo by Kim Hansen, postprocessing by Richard Bartz and Kim Hansen, Wikimedia Commons,
+[File:Middelgrunden wind farm 2009-07-01 edit filtered.jpg](https://commons.wikimedia.org/wiki/File:Middelgrunden_wind_farm_2009-07-01_edit_filtered.jpg).
+License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 **`mnist.npz`**: the MNIST handwritten digits, 60 000 to train on and 10 000 to test on, 28 × 28 gray pixels (`x_train`,
 `y_train`, `x_test`, `y_test`, uint8). Source: Y. LeCun, C. Cortes, C. J. C. Burges, The MNIST database of handwritten
