@@ -129,18 +129,12 @@ Source: Ehsan Ghane, written for this course (TMMV64, Linköping University).
 
 | File | Size |
 |:--|--:|
-| `convolutional-networks/temperature_linkoping_2022-03.csv` | 9 kB |
 | `convolutional-networks/concrete_cracks_64.npz` | 9 MB |
 | `convolutional-networks/mnist.npz` | 11 MB |
 | `convolutional-networks/liu_logo_38x22.png` | 1 kB |
 | `convolutional-networks/concrete_wall.jpg` | 0.3 MB |
-| `convolutional-networks/cylinder_wake_Re100_500_1000.npz` | 22 MB |
 | `convolutional-networks/middelgrunden_480x300.png` | 53 kB |
 | `convolutional-networks/cylinder_wake_sensors.npz` | 28 MB |
-
-**`temperature_linkoping_2022-03.csv`**: the hourly air temperature at Linköping-Malmslätt (station 85240) for 400 hours
-from 1 March 2022, in °C; eight missing hours filled by linear interpolation.
-Source: SMHI, open data. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 **`concrete_cracks_64.npz`**: 3000 squares of concrete photos, half with a crack, half without, as 64 × 64 gray images
 (`images`, uint8) with the label `crack` (1 or 0). Drawn at random from the 40 000 squares of the original data set,
@@ -152,8 +146,9 @@ Source: Ç. F. Özgenel, Concrete Crack Images for Classification, Mendeley Data
 sets of moments, the sensor readings `sensors_<set>` (moments × 2 × 6 × 12: u, v) and the whole fields `fields_<set>`
 (moments × 2 × 97 × 193, float16): `train`, Re = 100 and 1000, t = 300.2 to 314.9, with their mirror images
 (y → −y, v → −v); `check`, t = 315 to 317, likewise; `Re500`, Re = 500, t = 300.2 to 325, for testing. Also the grid `x`,
-`y`, the `cylinder` mask and the sensor positions `sensor_x`, `sensor_y`. Made from `cylinder_wake_Re100_500_1000.npz`.
-Source and license: as that file.
+`y`, the `cylinder` mask and the sensor positions `sensor_x`, `sensor_y`, on a uniform grid of spacing D/16 (`x` from
+−1 to 11 D, `y` from −3 to 3 D). Source: Saeed Salehi, Linköping University (simulations made for this course,
+OpenFOAM). License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 **`middelgrunden_480x300.png`**: the Middelgrunden offshore wind farm near Copenhagen, a row of turbines and their
 reflections, in gray, cropped and shrunk to 480 × 300 pixels. Source: photo by Kim Hansen, postprocessing by Richard Bartz and Kim Hansen, Wikimedia Commons,
@@ -169,8 +164,3 @@ of the lecture. © Linköping University; for teaching in this course.
 
 **`concrete_wall.jpg`**: one photo of a cracked concrete wall (1137 × 853). Source: Ç. F. Özgenel, Mendeley Data,
 [doi:10.17632/jwsn7tfbrp.1](https://doi.org/10.17632/jwsn7tfbrp.1). License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
-**`cylinder_wake_Re100_500_1000.npz`**: the velocity u, v of the two-dimensional cylinder wake at Re = 100, 500 and 1000
-(`U100`, `U500`, `U1000`: 125 moments × 2 × 97 × 193, float16) on a uniform grid of spacing D/16 (`x` from −1 to 11 D,
-`y` from −3 to 3 D), t = 300.2 to 325 (`t`). Source: Saeed Salehi, Linköping University (simulations made for this
-course, OpenFOAM). License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
