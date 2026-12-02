@@ -76,6 +76,25 @@ Source: Buscema, M., Terzi, S. and Tastle, W., *Steel Plates Faults*, UCI Machin
 [doi:10.24432/C5J88N](https://doi.org/10.24432/C5J88N); Semeion Research Center of Sciences of Communication, Rome.
 License: CC BY 4.0. Changes: the seven indicator columns of the kind stored as one array of names.
 
+## hw4: wakes behind five bluff bodies
+
+| File | Size |
+|:--|--:|
+| `hw4/wake_circle.npz` | 34 MB |
+| `hw4/wake_square.npz` | 34 MB |
+| `hw4/wake_triangle.npz` | 34 MB |
+| `hw4/wake_ellipse.npz` | 33 MB |
+| `hw4/wake_plate.npz` | 34 MB |
+
+Two-dimensional laminar simulations (OpenFOAM) of the flow around five bodies of the same frontal height D = 1 in a
+uniform flow of speed 1: a circle, a square, an equilateral triangle with its apex upstream, a 2:1 ellipse along the
+flow and a flat plate across the flow, each at nine Reynolds numbers, Re = 60 to 250. Each file holds one body: the
+vorticity (omega, float16) of 101 snapshots from t = 100 to 150 (step 0.5) on a uniform 81 x 241 grid
+(x = -2 to 22, y = -4 to 4, spacing 0.1 D; zero inside the body, marked by mask), and per Reynolds number the
+Strouhal number (St), the mean drag coefficient (Cd) and the rms lift coefficient (Cl_rms).
+
+Source: Aditya Prakash Ghosh, Linköping University (simulations made for this course). License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## projects/turbofan: turbofan engine degradation (NASA C-MAPSS)
 
 | File | Size |
