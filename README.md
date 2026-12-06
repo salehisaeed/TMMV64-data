@@ -95,6 +95,27 @@ Strouhal number (St), the mean drag coefficient (Cd) and the rms lift coefficien
 
 Source: Aditya Prakash Ghosh, Linköping University (simulations made for this course). License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+## plate-holes: strain around five holes in a loaded plate
+
+| File | Size |
+|:--|--:|
+| `plate-holes/plate_circle.npz` | 23 MB |
+| `plate-holes/plate_square.npz` | 23 MB |
+| `plate-holes/plate_triangle.npz` | 23 MB |
+| `plate-holes/plate_ellipse.npz` | 23 MB |
+| `plate-holes/plate_slot.npz` | 23 MB |
+
+Linear elastic finite-element solutions (plane stress, Poisson's ratio 0.3, quadratic triangles) of a large plate
+(radius 150 D) with one hole of height D = 1 at its center: a circle, a square, an equilateral triangle with a corner
+pointing towards -x, a 2:1 ellipse along x and a narrow slot (0.1 D x D) across x. The plate is loaded far from the
+hole by principal stresses 1 and lam at the angle theta to the x axis: nine biaxial ratios lam = -1 to 1 (step 0.25)
+and 100 directions theta = 0 to 178.2 degrees (step 1.8). Each file holds one hole: the shear strain the hole adds
+(gamma, float16, in units of sigma_1 / E; the shear strain of the plate minus that of the same load without the hole)
+on a uniform 81 x 181 grid (x = -2 to 16, y = -4 to 4, spacing 0.1 D; zero inside the hole), with random measurement
+noise of standard deviation 0.02 added (noise).
+
+Source: Saeed Salehi, Linköping University (computed for this course). License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## projects/turbofan: turbofan engine degradation (NASA C-MAPSS)
 
 | File | Size |
