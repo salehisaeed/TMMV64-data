@@ -204,3 +204,18 @@ of the lecture. © Linköping University; for teaching in this course.
 
 **`concrete_wall.jpg`**: one photo of a cracked concrete wall (1137 × 853). Source: Ç. F. Özgenel, Mendeley Data,
 [doi:10.17632/jwsn7tfbrp.1](https://doi.org/10.17632/jwsn7tfbrp.1). License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## physics-informed: the code behind the slides on physics-informed machine learning
+
+| File | Size |
+|:--|--:|
+| `physics-informed/cylinder_wake_camera.npz` | 0.5 MB |
+
+**`cylinder_wake_camera.npz`**: the cylinder wake at Re = 100 as a PIV camera would see it, for training a
+physics-informed network that finds the velocity where nothing was measured and the pressure. The velocity `u`, `v`
+(60 moments × 357 points) at the moments `t` (300.2 to 312, two shedding periods) on a grid of spacing 0.25 D (`x`,
+`y`), with nothing inside the cylinder (diameter 1, at the origin) and nothing in the laser shadow behind it
+(x > 0, |y| < 0.6). For checking only, the simulation's answer at one moment `t_check` on its 21 626 mesh cells in the
+window x from −1 to 8, y from −2 to 2: `x_check`, `y_check`, `u_check`, `v_check` and the pressure `p_check` (its mean
+removed). Source: Saeed Salehi, Linköping University (simulation made for this course, OpenFOAM). License:
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
