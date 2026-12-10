@@ -196,8 +196,8 @@ reflections, in gray, cropped and shrunk to 480 × 300 pixels. Source: photo by 
 License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 **`mnist.npz`**: the MNIST handwritten digits, 60 000 to train on and 10 000 to test on, 28 × 28 gray pixels (`x_train`,
-`y_train`, `x_test`, `y_test`, uint8). Source: Y. LeCun, C. Cortes, C. J. C. Burges, The MNIST database of handwritten
-digits. License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+`y_train`, `x_test`, `y_test`, uint8). Source: Y. LeCun, C. Cortes and C. J. C. Burges, *The MNIST database of handwritten
+digits* (1998). License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 **`liu_logo_38x22.png`**: the logo of Linköping University drawn in 38 × 22 black or white pixels, for the pixel examples
 of the lecture. © Linköping University; for teaching in this course.
